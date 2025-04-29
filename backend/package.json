@@ -20,9 +20,9 @@
     "backend-test": "jest",
     "backend-serve": "ts-node -r tsconfig-paths/register src/server.ts",
     "backend-debug-watch": "nodemon --watch \"src/**\" --watch \"../common/**\" --ext \"ts,json\" --ignore \"src/**/*.spec.ts\" --exec \"yarn run backend-serve\"",
-    "dev-dependencies-link-fmp": "yarn link financialmodelingprep-openapi",
-    "dev-dependencies-link-eod": "yarn link eodhistoricaldata-openapi",
-    "dev-dependencies-link-parse-server": "yarn link parse-server"
+    "dev-dependencies-link-fmp": "node init && yarn link financialmodelingprep-openapi",
+    "dev-dependencies-link-eod": "node init && yarn link eodhistoricaldata-openapi",
+    "dev-dependencies-link-parse-server": "node init && yarn link parse-server"
   },
   "engines": {
     "node": ">=14.0",
